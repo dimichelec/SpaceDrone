@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
-  <title>Lead scale degree</title>
+  <title>Three musical notes</title>
   <g fill="none" stroke="#202832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M5 36h7v-6h8v-6h8v-6h8v-6h7"/>
-    <path d="M5 42h38"/>
+    <path d="M11.5 32V12h30v20M26.5 27V12"/>
+    <ellipse cx="8" cy="34" rx="4" ry="2.8" transform="rotate(-20 8 34)" fill="#202832" stroke="none"/>
+    <ellipse cx="23" cy="29" rx="4" ry="2.8" transform="rotate(-20 23 29)" fill="#202832" stroke="none"/>
+    <ellipse cx="38" cy="34" rx="4" ry="2.8" transform="rotate(-20 38 34)" fill="#202832" stroke="none"/>
   </g>
 </svg>
