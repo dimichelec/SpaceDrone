@@ -21,7 +21,6 @@ ToDo:
 ** Sound 
 
 ** Controls
-* Do a controls map to see what the layout looks like
 
 * Stereo Spread: Add controllable stereo panning/spread and dual-detune voices for a wider stereo drone.
 * Drone Intervals: Make drone interval selectable (unison, 4th, 5th, octave, b7, 9th) with smooth crossfades.
@@ -82,10 +81,6 @@ void AudioCallback(AudioHandle::InputBuffer in,
     }
 }
 
-
-inline float lerp(float x, float x_min, float x_max, float out_min, float out_max) {
-    return (x - x_min) * (out_max - out_min)/(x_max - x_min) + out_min;
-}
 
 int main(void)
 {
