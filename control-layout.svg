@@ -13,6 +13,8 @@
       .pad-id { fill: #202832; font: 700 12px Arial, sans-serif; text-anchor: middle; }
       .slider-track { fill: none; stroke: #202832; stroke-width: 4; stroke-linecap: round; }
       .slider-thumb { fill: #f7f8f6; stroke: #202832; stroke-width: 3; }
+      .knob-shell { fill: #fff; stroke: #202832; stroke-width: 2.5; }
+      .knob-mark, .knob-scale { fill: none; stroke: #202832; stroke-width: 2.5; stroke-linecap: round; }
       .icon { fill: none; stroke: #202832; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
       .switch-box { fill: #fff; stroke: #202832; stroke-width: 2; }
       .switch-point { fill: #f7f8f6; stroke: #202832; stroke-width: 2; }
@@ -67,15 +69,12 @@
       <path d="M7 20h8l9-8v24l-9-8H7zM29 19c4 3 4 7 0 10m5-15c8 6 8 14 0 20"/>
     </symbol>
     <symbol id="lead-volume" viewBox="0 0 48 48">
-      <path d="M7 9v30m12-30v30m12-30v30"/>
-      <circle cx="7" cy="25" r="3.5"/>
-      <circle cx="19" cy="16" r="3.5"/>
-      <circle cx="31" cy="31" r="3.5"/>
-      <path d="M37 24c2-6 4-6 6 0s4 6 6 0"/>
+      <path d="M3 24C5 24 5 22 8 24S11 26 13 24C15 24 15 20 18 24S21 28 23 24C25 24 25 18 28 24S31 30 33 24C35 24 35 16 38 24S41 32 43 24"/>
     </symbol>
     <symbol id="synth-volume" viewBox="0 0 48 48">
-      <path d="M4 12c3-4 6-4 9 0m-9 8c3-4 6-4 9 0m2-4h6m-3-3 3 3-3 3m7-9v24m8-15c2-6 4-6 6 0s4 6 6 0"/>
-      <circle cx="25" cy="19" r="4"/>
+      <path d="M3 8C5 8 5 7 8 8S11 9 13 8C15 8 15 6 18 8S21 10 23 8C25 8 25 5 28 8S31 11 33 8C35 8 35 4 38 8S41 12 43 8"/>
+      <path d="M3 24C5 24 5 22 8 24S11 26 13 24C15 24 15 21 18 24S21 27 23 24C25 24 25 20 28 24S31 28 33 24C35 24 35 19 38 24S41 29 43 24"/>
+      <path d="M3 40C5 40 5 37 8 40S11 43 13 40C15 40 15 36 18 40S21 44 23 40C25 40 25 35 28 40S31 45 33 40C35 40 35 34 38 40S41 46 43 40"/>
     </symbol>
     <symbol id="glide" viewBox="0 0 48 48">
       <path d="m5 17 10 14 10-14 10 14 8-11M5 39c12 0 9-16 20-16s8 16 18 16"/>
@@ -85,6 +84,11 @@
       <circle cx="15" cy="12" r="2.5"/>
       <circle cx="25" cy="23" r="2.5"/>
       <circle cx="15" cy="34" r="2.5"/>
+    </symbol>
+    <symbol id="rotary-knob" viewBox="0 0 48 48">
+      <path class="knob-scale" d="M10 13l4 4m20-4-4 4"/>
+      <circle class="knob-shell" cx="24" cy="26" r="16"/>
+      <path class="knob-mark" d="M24 26l7-11"/>
     </symbol>
   </defs>
 
@@ -109,31 +113,27 @@
     <text class="pad-id" x="32" y="54">P11</text>
   </g>
 
-  <text class="small-label" x="450" y="232">SLIDERS</text>
+  <text class="small-label" x="450" y="232">KNOBS</text>
 
   <g>
     <text class="control-id" x="300" y="258">S31</text>
     <use class="icon" href="#degree" x="278" y="267" width="44" height="44"/>
-    <path class="slider-track" d="M300 320v55"/>
-    <circle class="slider-thumb" cx="300" cy="350" r="8"/>
+    <use href="#rotary-knob" x="276" y="314" width="48" height="48"/>
   </g>
   <g>
     <text class="control-id" x="410" y="258">S32</text>
     <use class="icon" href="#shape" x="388" y="267" width="44" height="44"/>
-    <path class="slider-track" d="M410 320v55"/>
-    <circle class="slider-thumb" cx="410" cy="340" r="8"/>
+    <use href="#rotary-knob" x="386" y="314" width="48" height="48"/>
   </g>
   <g>
     <text class="control-id" x="520" y="258">S33</text>
     <use class="icon" href="#reverb" x="498" y="267" width="44" height="44"/>
-    <path class="slider-track" d="M520 320v55"/>
-    <circle class="slider-thumb" cx="520" cy="350" r="8"/>
+    <use href="#rotary-knob" x="496" y="314" width="48" height="48"/>
   </g>
   <g>
     <text class="control-id" x="630" y="258">S34</text>
     <use class="icon" href="#filter" x="608" y="267" width="44" height="44"/>
-    <path class="slider-track" d="M630 320v55"/>
-    <circle class="slider-thumb" cx="630" cy="340" r="8"/>
+    <use href="#rotary-knob" x="606" y="314" width="48" height="48"/>
   </g>
 
   <g>
@@ -152,14 +152,12 @@
   <g>
     <text class="control-id" x="350" y="425">S30</text>
     <use class="icon" href="#root" x="328" y="434" width="44" height="44"/>
-    <path class="slider-track" d="M350 486v42"/>
-    <circle class="slider-thumb" cx="350" cy="505" r="8"/>
+    <use href="#rotary-knob" x="326" y="482" width="48" height="48"/>
   </g>
   <g>
     <text class="control-id" x="550" y="425">S35</text>
     <use class="icon" href="#drone-volume" x="528" y="434" width="44" height="44"/>
-    <path class="slider-track" d="M550 486v42"/>
-    <circle class="slider-thumb" cx="550" cy="505" r="8"/>
+    <use href="#rotary-knob" x="526" y="482" width="48" height="48"/>
   </g>
 
   <path class="rule" d="M95 540h710"/>

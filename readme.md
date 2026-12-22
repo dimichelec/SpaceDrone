@@ -6,7 +6,7 @@ This control surface combines lead-note selection, drone controls, reverb, and s
 
 ![Line drawing of the Synthux Academy Simple Touch controls, with SpaceDrone symbols](./control-layout.svg)
 
-`Pxx` labels are touch pads; `Sxx` labels are slider/switch control positions. The labels identify the physical controls and are referenced in the sections below.
+`Pxx` labels are touch pads. S30-S35 are knobs, S36/S37 are sliders, and S07/S08 plus S09/S10 are three-position switches.
 
 ## 1) Main performance controls
 
