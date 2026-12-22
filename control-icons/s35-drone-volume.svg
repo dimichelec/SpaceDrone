@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
   <title>Drone volume</title>
   <g fill="none" stroke="#202832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M7 20h8l9-8v24l-9-8H7z"/>
-    <path d="M29 19c4 3 4 7 0 10m5-15c8 6 8 14 0 20"/>
+    <path d="M3 24C4 24 4 22 6.5 24S9 26 10 24C11 24 11 21 13.5 24S16 27 17 24C18 24 18 19.5 20.5 24S23 28.5 24 24C25 24 25 18 27.5 24S30 30 31 24C32 24 32 16.5 34.5 24S37 31.5 38 24C39 24 39 15 41.5 24S44 33 45 24"/>
   </g>
 </svg>
