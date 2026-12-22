@@ -1,0 +1,244 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1220" viewBox="0 0 900 1220" role="img">
+  <title>Synthux Academy Simple Touch control map for SpaceDrone</title>
+  <desc>Line drawing of the Simple Touch control surface, with SpaceDrone functions and matching symbols shown at each control.</desc>
+  <defs>
+    <style>
+      .board { fill: #f7f8f6; stroke: #202832; stroke-width: 4; }
+      .rule, .track { fill: none; stroke: #66717b; stroke-width: 2; stroke-linecap: round; }
+      .title { fill: #202832; font: 700 28px Arial, sans-serif; letter-spacing: 2px; text-anchor: middle; }
+      .subtitle { fill: #66717b; font: 13px Arial, sans-serif; letter-spacing: 1.5px; text-anchor: middle; }
+      .control-id { fill: #202832; font: 700 14px Arial, sans-serif; text-anchor: middle; }
+      .small-label { fill: #66717b; font: 11px Arial, sans-serif; text-anchor: middle; }
+      .pad { fill: #fff; stroke: #202832; stroke-width: 2.5; }
+      .pad-id { fill: #202832; font: 700 12px Arial, sans-serif; text-anchor: middle; }
+      .slider-track { fill: none; stroke: #202832; stroke-width: 4; stroke-linecap: round; }
+      .slider-thumb { fill: #f7f8f6; stroke: #202832; stroke-width: 3; }
+      .icon { fill: none; stroke: #202832; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .switch-box { fill: #fff; stroke: #202832; stroke-width: 2; }
+      .switch-point { fill: #f7f8f6; stroke: #202832; stroke-width: 2; }
+      .switch-selected { fill: #202832; }
+    </style>
+    <symbol id="mute" viewBox="0 0 48 48">
+      <path d="M5 24c4-9 8-9 12 0s8 9 12 0"/>
+      <path d="m22 8 19 32M41 8 22 40"/>
+    </symbol>
+    <symbol id="fade" viewBox="0 0 48 48">
+      <path d="M5 34h8V14h10v20h10V14h10"/>
+      <path d="M5 41h38"/>
+    </symbol>
+    <symbol id="unused" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="17" stroke-dasharray="4 4"/>
+      <path d="M17 24h14"/>
+    </symbol>
+    <symbol id="mode" viewBox="0 0 48 48">
+      <path d="M14 34V12m0 0-7 7m7-7 7 7"/>
+      <path d="M34 14v22m0 0-7-7m7 7 7-7"/>
+      <path d="M22 24h4"/>
+    </symbol>
+    <symbol id="notes" viewBox="0 0 48 48">
+      <path d="M6 34h36"/>
+      <circle cx="9" cy="22" r="3"/>
+      <circle cx="17" cy="22" r="3"/>
+      <circle cx="24" cy="22" r="3"/>
+      <circle cx="31" cy="22" r="3"/>
+      <circle cx="39" cy="22" r="3"/>
+      <path d="M24 33v-7"/>
+    </symbol>
+    <symbol id="root" viewBox="0 0 48 48">
+      <circle cx="24" cy="24" r="13"/>
+      <circle cx="24" cy="24" r="4"/>
+      <path d="M24 4v7m0 26v7M4 24h7m26 0h7M10 10l5 5m18 18 5 5m0-28-5 5m-18 18-5 5"/>
+    </symbol>
+    <symbol id="degree" viewBox="0 0 48 48">
+      <path d="M5 36h7v-6h8v-6h8v-6h8v-6h7M5 42h38"/>
+    </symbol>
+    <symbol id="shape" viewBox="0 0 48 48">
+      <path d="M2 23c3-8 6-8 9 0s6 8 9 0m1 0h5m-3-3 3 3-3 3"/>
+      <path d="M29 32V14h7v18h7V14h3"/>
+    </symbol>
+    <symbol id="reverb" viewBox="0 0 48 48">
+      <path d="M3 23c4-9 8-9 12 0s8 9 12 0 8-9 12 0M9 34h27M14 39h17"/>
+    </symbol>
+    <symbol id="filter" viewBox="0 0 48 48">
+      <path d="M7 8v32h36"/>
+      <path d="M10 35c9 0 11-2 16-11S34 12 42 12M28 37h13m-4-4 4 4-4 4"/>
+    </symbol>
+    <symbol id="drone-volume" viewBox="0 0 48 48">
+      <path d="M7 20h8l9-8v24l-9-8H7zM29 19c4 3 4 7 0 10m5-15c8 6 8 14 0 20"/>
+    </symbol>
+    <symbol id="lead-volume" viewBox="0 0 48 48">
+      <path d="M7 9v30m12-30v30m12-30v30"/>
+      <circle cx="7" cy="25" r="3.5"/>
+      <circle cx="19" cy="16" r="3.5"/>
+      <circle cx="31" cy="31" r="3.5"/>
+      <path d="M37 24c2-6 4-6 6 0s4 6 6 0"/>
+    </symbol>
+    <symbol id="synth-volume" viewBox="0 0 48 48">
+      <path d="M4 12c3-4 6-4 9 0m-9 8c3-4 6-4 9 0m2-4h6m-3-3 3 3-3 3m7-9v24m8-15c2-6 4-6 6 0s4 6 6 0"/>
+      <circle cx="25" cy="19" r="4"/>
+    </symbol>
+    <symbol id="glide" viewBox="0 0 48 48">
+      <path d="m5 17 10 14 10-14 10 14 8-11M5 39c12 0 9-16 20-16s8 16 18 16"/>
+    </symbol>
+    <symbol id="bank" viewBox="0 0 48 48">
+      <path d="M7 12h28M7 23h28M7 34h28M41 12v22m-4-4 4 4 4-4"/>
+      <circle cx="15" cy="12" r="2.5"/>
+      <circle cx="25" cy="23" r="2.5"/>
+      <circle cx="15" cy="34" r="2.5"/>
+    </symbol>
+  </defs>
+
+  <rect class="board" x="35" y="25" width="830" height="1170" rx="42"/>
+  <circle class="rule" cx="70" cy="60" r="7"/>
+  <circle class="rule" cx="830" cy="60" r="7"/>
+  <circle class="rule" cx="70" cy="1160" r="7"/>
+  <circle class="rule" cx="830" cy="1160" r="7"/>
+
+  <text class="title" x="450" y="88">SYNTHUX ACADEMY</text>
+  <text class="subtitle" x="450" y="112">SIMPLE TOUCH - SPACEDRONE CONTROL MAP</text>
+  <path class="rule" d="M95 132h710"/>
+
+  <g transform="translate(378 145)">
+    <rect class="pad" width="64" height="64" rx="14"/>
+    <use class="icon" href="#unused" x="18" y="8" width="28" height="28"/>
+    <text class="pad-id" x="32" y="54">P10</text>
+  </g>
+  <g transform="translate(458 145)">
+    <rect class="pad" width="64" height="64" rx="14"/>
+    <use class="icon" href="#unused" x="18" y="8" width="28" height="28"/>
+    <text class="pad-id" x="32" y="54">P11</text>
+  </g>
+
+  <text class="small-label" x="450" y="232">SLIDERS</text>
+
+  <g>
+    <text class="control-id" x="300" y="258">S31</text>
+    <use class="icon" href="#degree" x="278" y="267" width="44" height="44"/>
+    <path class="slider-track" d="M300 320v55"/>
+    <circle class="slider-thumb" cx="300" cy="350" r="8"/>
+  </g>
+  <g>
+    <text class="control-id" x="410" y="258">S32</text>
+    <use class="icon" href="#shape" x="388" y="267" width="44" height="44"/>
+    <path class="slider-track" d="M410 320v55"/>
+    <circle class="slider-thumb" cx="410" cy="340" r="8"/>
+  </g>
+  <g>
+    <text class="control-id" x="520" y="258">S33</text>
+    <use class="icon" href="#reverb" x="498" y="267" width="44" height="44"/>
+    <path class="slider-track" d="M520 320v55"/>
+    <circle class="slider-thumb" cx="520" cy="350" r="8"/>
+  </g>
+  <g>
+    <text class="control-id" x="630" y="258">S34</text>
+    <use class="icon" href="#filter" x="608" y="267" width="44" height="44"/>
+    <path class="slider-track" d="M630 320v55"/>
+    <circle class="slider-thumb" cx="630" cy="340" r="8"/>
+  </g>
+
+  <g>
+    <text class="control-id" x="155" y="276">S36</text>
+    <use class="icon" href="#lead-volume" x="133" y="286" width="44" height="44"/>
+    <path class="slider-track" d="M155 342v82"/>
+    <circle class="slider-thumb" cx="155" cy="370" r="8"/>
+  </g>
+  <g>
+    <text class="control-id" x="745" y="276">S37</text>
+    <use class="icon" href="#synth-volume" x="723" y="286" width="44" height="44"/>
+    <path class="slider-track" d="M745 342v82"/>
+    <circle class="slider-thumb" cx="745" cy="385" r="8"/>
+  </g>
+
+  <g>
+    <text class="control-id" x="350" y="425">S30</text>
+    <use class="icon" href="#root" x="328" y="434" width="44" height="44"/>
+    <path class="slider-track" d="M350 486v42"/>
+    <circle class="slider-thumb" cx="350" cy="505" r="8"/>
+  </g>
+  <g>
+    <text class="control-id" x="550" y="425">S35</text>
+    <use class="icon" href="#drone-volume" x="528" y="434" width="44" height="44"/>
+    <path class="slider-track" d="M550 486v42"/>
+    <circle class="slider-thumb" cx="550" cy="505" r="8"/>
+  </g>
+
+  <path class="rule" d="M95 540h710"/>
+
+  <g transform="translate(284 558)">
+    <rect class="pad" width="72" height="72" rx="15"/>
+    <use class="icon" href="#mute" x="20" y="8" width="32" height="32"/>
+    <text class="pad-id" x="36" y="60">P00</text>
+  </g>
+  <g transform="translate(414 558)">
+    <rect class="pad" width="72" height="72" rx="15"/>
+    <use class="icon" href="#unused" x="20" y="8" width="32" height="32"/>
+    <text class="pad-id" x="36" y="60">P01</text>
+  </g>
+  <g transform="translate(544 558)">
+    <rect class="pad" width="72" height="72" rx="15"/>
+    <use class="icon" href="#fade" x="20" y="8" width="32" height="32"/>
+    <text class="pad-id" x="36" y="60">P02</text>
+  </g>
+
+  <g transform="translate(220 664)">
+    <rect class="switch-box" width="250" height="96" rx="16"/>
+    <use class="icon" href="#glide" x="12" y="20" width="54" height="54"/>
+    <text class="control-id" x="159" y="32">SWITCH A</text>
+    <text class="small-label" x="159" y="51">S09 / S10 - GLIDE</text>
+    <path class="track" d="M105 73h108"/>
+    <circle class="switch-point" cx="105" cy="73" r="5"/>
+    <circle class="switch-selected" cx="159" cy="73" r="5"/>
+    <circle class="switch-point" cx="213" cy="73" r="5"/>
+  </g>
+  <g transform="translate(490 664)">
+    <rect class="switch-box" width="250" height="96" rx="16"/>
+    <use class="icon" href="#bank" x="12" y="20" width="54" height="54"/>
+    <text class="control-id" x="159" y="32">SWITCH B</text>
+    <text class="small-label" x="159" y="51">S07 / S08 - NOTE BANK</text>
+    <path class="track" d="M105 73h108"/>
+    <circle class="switch-point" cx="105" cy="73" r="5"/>
+    <circle class="switch-selected" cx="159" cy="73" r="5"/>
+    <circle class="switch-point" cx="213" cy="73" r="5"/>
+  </g>
+
+  <text class="small-label" x="450" y="799">NOTE PADS - SELECT A LEAD DEGREE</text>
+  <g transform="translate(330 816)">
+    <rect class="pad" width="72" height="72" rx="15"/>
+    <use class="icon" href="#notes" x="20" y="8" width="32" height="32"/>
+    <text class="pad-id" x="36" y="60">P04</text>
+  </g>
+  <g transform="translate(414 816)">
+    <rect class="pad" width="72" height="72" rx="15"/>
+    <use class="icon" href="#notes" x="20" y="8" width="32" height="32"/>
+    <text class="pad-id" x="36" y="60">P05</text>
+  </g>
+  <g transform="translate(498 816)">
+    <rect class="pad" width="72" height="72" rx="15"/>
+    <use class="icon" href="#notes" x="20" y="8" width="32" height="32"/>
+    <text class="pad-id" x="36" y="60">P06</text>
+  </g>
+  <g transform="translate(246 904)">
+    <rect class="pad" width="72" height="72" rx="15"/>
+    <use class="icon" href="#notes" x="20" y="8" width="32" height="32"/>
+    <text class="pad-id" x="36" y="60">P03</text>
+  </g>
+  <g transform="translate(582 904)">
+    <rect class="pad" width="72" height="72" rx="15"/>
+    <use class="icon" href="#notes" x="20" y="8" width="32" height="32"/>
+    <text class="pad-id" x="36" y="60">P07</text>
+  </g>
+
+  <text class="small-label" x="450" y="1010">MODE SELECTION</text>
+  <g transform="translate(354 1024)">
+    <rect class="pad" width="72" height="72" rx="15"/>
+    <use class="icon" href="#mode" x="20" y="8" width="32" height="32"/>
+    <text class="pad-id" x="36" y="60">P08</text>
+  </g>
+  <g transform="translate(474 1024)">
+    <rect class="pad" width="72" height="72" rx="15"/>
+    <use class="icon" href="#mode" x="20" y="8" width="32" height="32"/>
+    <text class="pad-id" x="36" y="60">P09</text>
+  </g>
+
+  <text class="small-label" x="450" y="1132">P01, P10, P11 ARE UNASSIGNED - SWITCHES ARE THREE-POSITION</text>
+</svg>

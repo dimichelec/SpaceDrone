@@ -2,24 +2,9 @@
 
 This control surface combines lead-note selection, drone controls, reverb, and stereo input pass-through. The main logic is in `Controls::Process()`, with pad events handled by `OnPadTouch()` and `OnPadRelease()`.
 
-## Control Layout (Pads & Sliders/knobs)
+## Control Layout
 
-```text
-             P10  P11
-
-        S31  S32  S33  S34
-   S36                      S37
-        S30            S35
-
-          P00   P01   P02
-              S09
-              S10     S07
-                      S08
-
-          P04   P05   P06
-   P03                       P07
-         P08           P09
-```
+![Line drawing of the Synthux Academy Simple Touch controls, with SpaceDrone symbols](./control-layout.svg)
 
 `Pxx` labels are touch pads; `Sxx` labels are slider/switch control positions. The labels identify the physical controls and are referenced in the sections below.
 
