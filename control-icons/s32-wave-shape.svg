@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>Sine to square wave shape</title>
+  <g fill="none" stroke="#202832" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 23c3-8 6-8 9 0s6 8 9 0"/>
+    <path d="M21 23h5m-3-3 3 3-3 3"/>
+    <path d="M29 32V14h7v18h7V14h3"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+/build/
+/buildx/
+/.vscode/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.lst

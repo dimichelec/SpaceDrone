@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>Root note</title>
+  <g fill="none" stroke="#202832" stroke-width="2.5" stroke-linecap="round">
+    <circle cx="24" cy="24" r="13"/>
+    <circle cx="24" cy="24" r="4"/>
+    <path d="M24 4v7m0 26v7M4 24h7m26 0h7M10 10l5 5m18 18 5 5m0-28-5 5m-18 18-5 5"/>
+  </g>
+</svg>

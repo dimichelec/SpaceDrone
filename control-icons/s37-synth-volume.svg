@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>Synth master volume</title>
+  <g fill="none" stroke="#202832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 12c3-4 6-4 9 0m-9 8c3-4 6-4 9 0"/>
+    <path d="M15 16h6m-3-3 3 3-3 3"/>
+    <path d="M25 7v32"/>
+    <circle cx="25" cy="19" r="4"/>
+    <path d="M33 24c2-6 4-6 6 0s4 6 6 0"/>
+  </g>
+</svg>

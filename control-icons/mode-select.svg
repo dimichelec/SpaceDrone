@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>Mode up and down</title>
+  <g fill="none" stroke="#202832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 34V12m0 0-7 7m7-7 7 7"/>
+    <path d="M34 14v22m0 0-7-7m7 7 7-7"/>
+    <path d="M22 24h4"/>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <title>Fade input and synth output</title>
+  <g fill="none" stroke="#202832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 34h8V14h10v20h10V14h10"/>
+    <path d="M5 41h38"/>
+  </g>
+</svg>
