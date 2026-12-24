@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
-  <title>Reverb amount</title>
+  <title>Three delayed waves diminishing from left to right</title>
   <g fill="none" stroke="#202832" stroke-width="2.3" stroke-linecap="round">
-    <path d="M3 23c4-9 8-9 12 0s8 9 12 0 8-9 12 0"/>
-    <path d="M9 34h27M14 39h17"/>
+    <path d="M2 24Q6.75 6 11.5 24Q16.25 38 21 24Q25.75 14 30.5 24Q35.25 30 40 24"/>
+    <path d="M5 24Q9.75 10 14.5 24Q19.25 34 24 24Q28.75 18 33.5 24Q38.25 26 43 24"/>
+    <path d="M8 24Q12.75 14 17.5 24Q22.25 32 27 24Q31.75 20 36.5 24Q41.25 26 46 24"/>
   </g>
 </svg>

@@ -51,6 +51,74 @@ ReverbSc DSY_SDRAM_BSS verb;
 
 float sampleRate;
 
+void UpdateModeLed()
+{
+    enum class Phase
+    {
+        Waiting,
+        PulseOn,
+        PulseGap
+    };
+
+    static Phase phase = Phase::Waiting;
+    static unsigned long phaseStarted = 0;
+    static int displayedMode = -1;
+    static int modeValueRemaining = 0;
+    static bool currentPulseIsLong = false;
+
+    const unsigned long now = System::GetNow();
+    if (displayedMode != modeIndex)
+    {
+        displayedMode = modeIndex;
+        modeValueRemaining = modeIndex + 1;
+        currentPulseIsLong = modeValueRemaining >= 4;
+        phase = Phase::PulseOn;
+        phaseStarted = now;
+        hw.SetLed(true);
+        return;
+    }
+
+    const unsigned long elapsed = now - phaseStarted;
+    switch (phase)
+    {
+        case Phase::Waiting:
+            if (elapsed >= 3000)
+            {
+                modeValueRemaining = modeIndex + 1;
+                currentPulseIsLong = modeValueRemaining >= 4;
+                phase = Phase::PulseOn;
+                phaseStarted = now;
+                hw.SetLed(true);
+            }
+            break;
+        case Phase::PulseOn:
+            if (elapsed >= (currentPulseIsLong ? 400 : 100))
+            {
+                hw.SetLed(false);
+                modeValueRemaining -= currentPulseIsLong ? 4 : 1;
+                phase = Phase::PulseGap;
+                phaseStarted = now;
+            }
+            break;
+        case Phase::PulseGap:
+            if (elapsed >= 150)
+            {
+                if (modeValueRemaining > 0)
+                {
+                    currentPulseIsLong = modeValueRemaining >= 4;
+                    hw.SetLed(true);
+                    phase = Phase::PulseOn;
+                }
+                else
+                {
+                    phase = Phase::Waiting;
+                }
+                phaseStarted = now;
+            }
+            break;
+    }
+}
+
 void AudioCallback(AudioHandle::InputBuffer in,
                    AudioHandle::OutputBuffer out,
                    size_t size)
@@ -115,6 +183,7 @@ int main(void)
     while(1) {
         touch.Process();
         controls.Process();
+        UpdateModeLed();
 
         #ifdef DEBUG_MODE
             static unsigned long last_now = System::GetNow();

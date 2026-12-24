@@ -47,21 +47,20 @@
       <path d="M24 33v-7"/>
     </symbol>
     <symbol id="root" viewBox="0 0 48 48">
-      <circle cx="24" cy="24" r="13"/>
-      <circle cx="24" cy="24" r="4"/>
-      <path d="M24 4v7m0 26v7M4 24h7m26 0h7M10 10l5 5m18 18 5 5m0-28-5 5m-18 18-5 5"/>
+      <circle cx="11" cy="16" r="7"/>
+      <circle cx="11" cy="16" r="2.5"/>
+      <path d="M18 16h24v5h-6v6h-5v-6h-6v5h-7"/>
     </symbol>
     <symbol id="degree" viewBox="0 0 48 48">
-      <path d="M11.5 32V12h30v20M26.5 27V12"/>
-      <ellipse cx="8" cy="34" rx="4" ry="2.8" transform="rotate(-20 8 34)" fill="#202832" stroke="none"/>
-      <ellipse cx="23" cy="29" rx="4" ry="2.8" transform="rotate(-20 23 29)" fill="#202832" stroke="none"/>
-      <ellipse cx="38" cy="34" rx="4" ry="2.8" transform="rotate(-20 38 34)" fill="#202832" stroke="none"/>
+      <path d="M3 24Q6 10 9 24Q12 38 15 24Q16.5 10 18 24Q19.5 38 21 24Q22.5 10 24 24Q25.5 38 27 24Q28.5 10 30 24Q31.5 38 33 24Q36 10 39 24Q42 38 45 24"/>
     </symbol>
     <symbol id="shape" viewBox="0 0 48 48">
       <path d="M3 24C4.8 24 4.8 16 6.5 16S8.2 24 10 24C11.8 24 11.8 32 13.5 32S15.2 24 17 24C18 24 18 16 20 16H21C22.5 16 23 19 24 24 25 29 25.5 32 27 32H28C29.5 32 30 27 31 24V16H38V32H45V24"/>
     </symbol>
     <symbol id="reverb" viewBox="0 0 48 48">
-      <path d="M3 23c4-9 8-9 12 0s8 9 12 0 8-9 12 0M9 34h27M14 39h17"/>
+      <path d="M2 24Q6.75 6 11.5 24Q16.25 38 21 24Q25.75 14 30.5 24Q35.25 30 40 24"/>
+      <path d="M5 24Q9.75 10 14.5 24Q19.25 34 24 24Q28.75 18 33.5 24Q38.25 26 43 24"/>
+      <path d="M8 24Q12.75 14 17.5 24Q22.25 32 27 24Q31.75 20 36.5 24Q41.25 26 46 24"/>
     </symbol>
     <symbol id="filter" viewBox="0 0 48 48">
       <path d="M7 8v32h36"/>

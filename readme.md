@@ -30,6 +30,7 @@ This control surface combines lead-note selection, drone controls, reverb, and s
 - `HandleModeUp()` / `HandleModeDown()`
 - Change `modeIndex` (musical mode/scale selection)
 - Functional effect: selects the scale or harmonic context for note generation
+- The onboard LED encodes the selected mode number, replaying immediately after a mode change and every three seconds thereafter. A long pulse (400 ms) represents four; short pulses (100 ms) represent one each, so six is long-short-short and eight is long-long.
 - Modes, in Mode Down-to-Up order:
   1. Ionian (Major)
   2. Dorian (default)
