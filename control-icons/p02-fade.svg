@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
-  <title>Fade input and synth output</title>
+  <title>Audio wave fading out</title>
   <g fill="none" stroke="#202832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M5 34h8V14h10v20h10V14h10"/>
-    <path d="M5 41h38"/>
+    <path transform="translate(24 24) scale(1.25 1.5) translate(-24 -33)" d="M4 33c1 0 1-8 2-8s1 16 2 16 1-12 2-12 1 8 2 8 1-6 2-6 1 12 2 12 1-8 2-8 1 5 2 5 1-3 2-3 1 6 2 6 1-4 2-4 1 2 2 2 1-1 2-1 1 0 2 0"/>
   </g>
 </svg>

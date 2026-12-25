@@ -78,7 +78,7 @@ This control surface combines lead-note selection, drone controls, reverb, and s
 
 ### Root knob (S30)
 
-![Root note icon](./control-icons/s30-root.svg)
+![Musical key icon](./control-icons/s30-music-key.svg)
 - `rootMidi = int(touch->GetAdcValue(root_knob) * 12.0f) + 72;`
 - `droneRoot = rootMidi - 24;`
 - Functional effect:

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">Piano keys with the root key highlighted</title>
+  <rect x="3" y="5" width="42" height="38" rx="3" fill="#202832"/>
+  <rect x="5" y="7" width="38" height="34" rx="2" fill="#fff"/>
+  <path d="M18 25v16m12-16v16" stroke="#202832" stroke-width="1.5"/>
+  <path d="M13 7h8v16a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2zm14 0h8v16a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2z" fill="#202832"/>
+</svg>
