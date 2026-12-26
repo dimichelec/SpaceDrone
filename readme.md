@@ -12,38 +12,38 @@ This control surface combines lead-note selection, drone controls, reverb, and s
 
 ### Lead sound kill (P00)
 
-![Lead mute icon](./control-icons/p00-lead-mute.svg) Mutes the lead while pressed and unmutes it when released.
+![Lead mute icon](./control-icons/p00-lead-mute.svg)
+- Mutes the lead while pressed and unmutes it when released.
 
 ### Unused pads (P01, P10, P11)
 
-![Unused pad icon](./control-icons/unused-pads.svg) These pads are currently unassigned.
+![Unused pad icon](./control-icons/unused-pads.svg)
+- These pads are currently unassigned.
 
 ### Fade-Out/In pad (P02)
 
-![Fade icon](./control-icons/p02-fade.svg) Smoothly fades the direct stereo input and the synthesized output in or out.
+![Fade icon](./control-icons/p02-fade.svg)
+- Smoothly fades the direct stereo input and the synthesized output in or out.
 - The S37 fader affects only the synthesized output, not the direct input.
 
 
-### Mode Up / Mode Down pads
+### Mode Up/Down pads (P08, P09)
 
-![Mode selection icon](./control-icons/mode-select.svg) `mode_up_pad`, `mode_down_pad`
-- `HandleModeUp()` / `HandleModeDown()`
-- Change `modeIndex` (musical mode/scale selection)
+![Mode up icon](./control-icons/mode-up.svg) ![Mode down icon](./control-icons/mode-down.svg) 
 - Functional effect: selects the scale or harmonic context for note generation
 - The onboard LED encodes the selected mode number, replaying immediately after a mode change and every three seconds thereafter. A long pulse (400 ms) represents four; short pulses (100 ms) represent one each, so six is long-short-short and eight is long-long.
 - Modes, in Mode Down-to-Up order:
-  1. Ionian (Major)
-  2. Dorian (default)
-  3. Phrygian
-  4. Lydian
-  5. Mixolydian
-  6. Aeolian (Natural minor)
-  7. Locrian
+  - I. Ionian (Major)
+  - ii. Dorian (default)
+  - iii. Phrygian
+  - IV. Lydian
+  - V. Mixolydian
+  - vi. Aeolian (Natural minor)
+  - vii. Locrian
 
-## 2) Note pads
+## 2) Note pads (P03-P07)
 
 ![Note pads icon](./control-icons/note-pads.svg)
-- `notePads[5] = {3,4,5,6,7}`
 - Pressing a pad selects one of five lead degrees while held; Switch B selects which five-degree bank (0–4, 5–9, or 10–14).
 - Releasing the last held note pad returns pitch selection to the Degree knob.
 
@@ -55,7 +55,7 @@ This control surface combines lead-note selection, drone controls, reverb, and s
 
 ### Switch A
 
-![Glide icon](./control-icons/switch-a-glide.svg) `switchA` on S09/S10
+![Abrupt frequency change icon](./control-icons/switch-a-glide.svg) `switchA` on S09/S10
 - Read via `GetGlideSwitch()`
 - Returns one of:
   - `0.2f`

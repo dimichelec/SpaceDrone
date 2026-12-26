@@ -30,19 +30,20 @@
       <circle cx="24" cy="24" r="17" stroke-dasharray="4 4"/>
       <path d="M17 24h14"/>
     </symbol>
-    <symbol id="mode" viewBox="0 0 48 48">
-      <path d="M14 34V12m0 0-7 7m7-7 7 7"/>
-      <path d="M34 14v22m0 0-7-7m7 7 7-7"/>
-      <path d="M22 24h4"/>
+    <symbol id="mode-down" viewBox="0 0 48 48">
+      <g fill="#202832" stroke="#202832" stroke-width="0.7" font-family="Times New Roman, Georgia, serif" font-size="30" font-weight="900" text-anchor="middle">
+        <text x="24" y="38" textLength="46" lengthAdjust="spacingAndGlyphs">I ii...</text>
+      </g>
+    </symbol>
+    <symbol id="mode-up" viewBox="0 0 48 48">
+      <g fill="#202832" stroke="#202832" stroke-width="0.7" font-family="Times New Roman, Georgia, serif" font-size="30" font-weight="900" text-anchor="middle">
+        <text x="24" y="38" textLength="46" lengthAdjust="spacingAndGlyphs">vii vi...</text>
+      </g>
     </symbol>
     <symbol id="notes" viewBox="0 0 48 48">
-      <path d="M6 34h36"/>
-      <circle cx="9" cy="22" r="3"/>
-      <circle cx="17" cy="22" r="3"/>
-      <circle cx="24" cy="22" r="3"/>
-      <circle cx="31" cy="22" r="3"/>
-      <circle cx="39" cy="22" r="3"/>
-      <path d="M24 33v-7"/>
+      <ellipse cx="17" cy="35" rx="7" ry="5" transform="rotate(-20 17 35)" fill="#202832" stroke="none"/>
+      <path d="M23 33V9" fill="none"/>
+      <path d="M23 9c10 3 13 9 6 16 2-6-1-9-6-11z" fill="#202832" stroke="none"/>
     </symbol>
     <symbol id="root" viewBox="0 0 48 48">
       <rect x="3" y="5" width="42" height="38" rx="3" fill="#202832" stroke="none"/>
@@ -92,13 +93,13 @@
         c.65625 0 .65625 -8 1.3125 -8 s.65625 0 1.3125 8 c.65625 0 .65625 8 1.3125 8 s.65625 0 1.3125 -8"/>
     </symbol>
     <symbol id="glide" viewBox="0 0 48 48">
-      <path d="m5 17 10 14 10-14 10 14 8-11M5 39c12 0 9-16 20-16s8 16 18 16"/>
+      <path d="M4 24C6 24 6 12 8 12S10 36 12 36 14 12 16 12 18 36 20 36 22 12 24 12 26 36 28 36 29 12 30 12 31 36 32 36 33 12 34 12 35 36 36 36 37 12 38 12 39 36 40 36 41 12 42 12 43 36 44 36"/>
     </symbol>
     <symbol id="bank" viewBox="0 0 48 48">
-      <path d="M7 12h28M7 23h28M7 34h28M41 12v22m-4-4 4 4 4-4"/>
-      <circle cx="15" cy="12" r="2.5"/>
-      <circle cx="25" cy="23" r="2.5"/>
-      <circle cx="15" cy="34" r="2.5"/>
+      <g fill="none">
+        <circle cx="5" cy="40" r="2.2"/><circle cx="8.1" cy="37.1" r="2.2"/><circle cx="11.2" cy="34.2" r="2.2"/><circle cx="14.3" cy="31.3" r="2.2"/><circle cx="17.4" cy="28.4" r="2.2"/><circle cx="20.5" cy="25.5" r="2.2"/><circle cx="23.6" cy="22.6" r="2.2"/><circle cx="26.7" cy="19.7" r="2.2"/><circle cx="29.8" cy="16.8" r="2.2"/><circle cx="32.9" cy="13.9" r="2.2"/><circle cx="36" cy="11" r="2.2"/><circle cx="39.1" cy="8.1" r="2.2"/><circle cx="42.2" cy="5.2" r="2.2"/>
+      </g>
+      <path d="M15.85 0V48M28.25 0V48"/>
     </symbol>
     <symbol id="rotary-knob" viewBox="0 0 48 48">
       <path class="knob-scale" d="M10 13l4 4m20-4-4 4"/>
@@ -242,12 +243,12 @@
   <text class="small-label" x="450" y="1010">MODE SELECTION</text>
   <g transform="translate(354 1024)">
     <rect class="pad" width="72" height="72" rx="15"/>
-    <use class="icon" href="#mode" x="20" y="8" width="32" height="32"/>
+    <use class="icon" href="#mode-down" x="20" y="8" width="32" height="32"/>
     <text class="pad-id" x="36" y="60">P08</text>
   </g>
   <g transform="translate(474 1024)">
     <rect class="pad" width="72" height="72" rx="15"/>
-    <use class="icon" href="#mode" x="20" y="8" width="32" height="32"/>
+    <use class="icon" href="#mode-up" x="20" y="8" width="32" height="32"/>
     <text class="pad-id" x="36" y="60">P09</text>
   </g>
 

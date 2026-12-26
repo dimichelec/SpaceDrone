@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
-  <title>Note-pad bank switch</title>
-  <g fill="none" stroke="#202832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M7 12h28M7 23h28M7 34h28"/>
-    <circle cx="15" cy="12" r="2.5"/>
-    <circle cx="25" cy="23" r="2.5"/>
-    <circle cx="15" cy="34" r="2.5"/>
-    <path d="M41 12v22m-4-4 4 4 4-4"/>
+  <title>Five note pads shifted across three pitch ranges</title>
+  <g stroke="#202832" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="none">
+      <circle cx="5" cy="40" r="2.2"/><circle cx="8.1" cy="37.1" r="2.2"/><circle cx="11.2" cy="34.2" r="2.2"/><circle cx="14.3" cy="31.3" r="2.2"/><circle cx="17.4" cy="28.4" r="2.2"/><circle cx="20.5" cy="25.5" r="2.2"/><circle cx="23.6" cy="22.6" r="2.2"/><circle cx="26.7" cy="19.7" r="2.2"/><circle cx="29.8" cy="16.8" r="2.2"/><circle cx="32.9" cy="13.9" r="2.2"/><circle cx="36" cy="11" r="2.2"/><circle cx="39.1" cy="8.1" r="2.2"/><circle cx="42.2" cy="5.2" r="2.2"/>
+    </g>
+    <path d="M15.85 0V48M28.25 0V48" fill="none" stroke="#202832" stroke-width="1.8"/>
   </g>
 </svg>

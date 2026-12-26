@@ -1,12 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
-  <title>Lead note pads</title>
-  <g fill="none" stroke="#202832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M6 34h36"/>
-    <circle cx="9" cy="22" r="3"/>
-    <circle cx="17" cy="22" r="3"/>
-    <circle cx="24" cy="22" r="3"/>
-    <circle cx="31" cy="22" r="3"/>
-    <circle cx="39" cy="22" r="3"/>
-    <path d="M24 33v-7"/>
+  <title>Musical note for lead note pads</title>
+  <g fill="#202832" stroke="#202832" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="17" cy="35" rx="7" ry="5" transform="rotate(-20 17 35)" stroke="none"/>
+    <path d="M23 33V9" fill="none"/>
+    <path d="M23 9c10 3 13 9 6 16 2-6-1-9-6-11z" stroke="none"/>
   </g>
 </svg>
